@@ -58,6 +58,11 @@ window.LANCHISCIOTTE_CATALOGO = {
           "title": "Inseguendoti in volo",
           "cover": "assets/Album/inchiostro-e-note/inseguendoti-in-volo.jpg",
           "soundcloud": "https://soundcloud.com/lanchisciotte/inseguendoti-in-volo"
+        },
+        {
+          "title": "Naufragio",
+          "cover": "assets/Album/inchiostro-e-note/naufragio.jpg",
+          "soundcloud": "https://soundcloud.com/lanchisciotte/naufragio"
         }
       ]
     },
