@@ -55,6 +55,11 @@ window.LANCHISCIOTTE_CATALOGO = {
           "soundcloud": "https://soundcloud.com/lanchisciotte/again-steelness"
         },
         {
+          "title": "Misterioso",
+          "cover": "assets/Album/inchiostro-e-note/misterioso.jpg",
+          "soundcloud": "https://soundcloud.com/lanchisciotte/misterioso"
+        },
+        {
           "title": "Inseguendoti in volo",
           "cover": "assets/Album/inchiostro-e-note/inseguendoti-in-volo.jpg",
           "soundcloud": "https://soundcloud.com/lanchisciotte/inseguendoti-in-volo"
