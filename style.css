@@ -38,3 +38,26 @@
 .cta.cta-bandcamp{background:#C6A16E;color:#16191b;gap:12px;flex-wrap:wrap;max-width:100%}
 .cta.cta-bandcamp:hover{background:#E0BE8C}
 .cta.cta-bandcamp:focus-visible{outline:2px solid #F2EDE5;outline-offset:4px}
+
+/* Allineamento pulsanti piattaforme */
+#musica nav[aria-label="Ascolta Lanchisciotte sulle piattaforme"] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 8px;
+  margin-top: 25px;
+}
+#musica nav[aria-label="Ascolta Lanchisciotte sulle piattaforme"] .cta {
+  margin-top: 0;
+  min-height: 54px;
+  align-items: center;
+  justify-content: center;
+  line-height: 16px;
+}
+#musica nav .cta.cta-bandcamp {
+  background: #C6A16E;
+  color: #16191b;
+  gap: 12px;
+}
+#musica nav .cta.cta-bandcamp:hover { background: #E0BE8C; }
+#musica nav .cta-bandcamp svg { flex-shrink: 0; display: block; }
